@@ -1,0 +1,1 @@
+# bgc-aliptapaul-spss-project
